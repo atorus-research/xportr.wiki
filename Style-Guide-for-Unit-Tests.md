@@ -4,6 +4,9 @@
 
 # Test Styling
 
+All tests should start with the `function_name`, colon and then a short but illuminating subject.  
+
+For example,
   * test_that("xportr_fcn_name: Succinct but well-thought out test subject", {
 
 # Use of test data
