@@ -1,6 +1,7 @@
 # Use of `::` in code
 
   * Avoid using `::` unless you need a function not available in https://github.com/atorus-research/xportr/blob/main/R/xportr-package.R
+  * `withr::` is acceptable
 
 # Test Styling
 
