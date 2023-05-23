@@ -1,4 +1,4 @@
-As xportr is an evolving package, functions or arguments may need to be removed or replaced with more efficient options from one release to another. In such cases, the relevant function or argument must be marked as deprecated. This deprecation is done in three phases over our release cycles.
+As [xportr](https://github.com/atorus-research/xportr) is an evolving package, functions or arguments may need to be removed or replaced with more efficient options from one release to another. In such cases, the relevant function or argument must be marked as deprecated. This deprecation is done in three phases over our release cycles.
 
 **Phase 1:** The first release will issue a warning when using the depreciated function or argument by using `lifecycle::deprecate_warn()`.
 
