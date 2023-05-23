@@ -1,6 +1,6 @@
 As xportr is an evolving package, functions or arguments may need to be removed or replaced with more efficient options from one release to another. In such cases, the relevant function or argument must be marked as deprecated. This deprecation is done in three phases over our release cycles.
 
-**Phase 1:** The first release will issue a warning when using the depericated function or argument by using `lifecycle::deprecate_warn()`.
+**Phase 1:** The first release will issue a warning when using the depreciated function or argument by using `lifecycle::deprecate_warn()`.
 
 **Phase 2:** In the next release, an error will be thrown using `lifecycle::deprecate_stop()`.
 
@@ -12,7 +12,7 @@ As xportr is an evolving package, functions or arguments may need to be removed 
 
 #### Phase 1
 
-1. Use `lifecycle::deprecate_warn` inside the function to throw a deprecation watning when it is called. If the function is replaced by a newer function, provide the new function as the `with` argument inside the `lifecycle::deprecate_warn`
+1. Use `lifecycle::deprecate_warn` inside the function to throw a deprecation warning when it is called. If the function is replaced by a newer function, provide the new function as the `with` argument inside the `lifecycle::deprecate_warn`
 2. Add `lifecycle::badge("deprecated")` in the function description using roxygen comments
 3. Build the document using `devtools::document()` to make sure that the vignettes are updated
 
