@@ -52,7 +52,7 @@ xportr_old_func <- function((.df, metadata, domain = NULL, verbose = "none") {
 #' @param new_arg description about the new argument
 #'
 #' This function is *deprecated*. Please use the function `xportr_new_func()` instead
-xportr_old_func <- function((.df, metadata, new_arg, domain = NULL, verbose = "none", old_arg = deprecated()) {
+xportr_func <- function((.df, metadata, new_arg, domain = NULL, verbose = "none", old_arg = deprecated()) {
     if (!missing(old_arg)) {
         lifecycle::deprecate_warn(
             when = "1.0.0",
