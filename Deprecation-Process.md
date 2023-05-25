@@ -60,7 +60,7 @@ xportr_old_func <- function((.df, metadata, new_arg, domain = NULL, verbose = "n
             with = "xportr_new_func(new_arg = )",
             details = "Optionally provide more context about this change"
         )
-        nre_arg <- old_arg
+        new_arg <- old_arg
     }
     # Function logic
 }
