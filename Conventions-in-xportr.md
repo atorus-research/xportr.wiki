@@ -1,7 +1,9 @@
-_xportr_ strives to follow the guidance laid out in the [R Pacakges](https://r-pkgs.org/) manual.
+_xportr_ strives to follow the guidance laid out in the [R Packages](https://r-pkgs.org/) manual.
 
 We do deviate in the following ways:
-  * We try and avoid the use of `::` in our code and use a [xportr-package.R](https://github.com/atorus-research/xportr/blob/devel/R/xportr-package.R) file to load all the needed imports.
+  * Double colon usage `::`
+    * Avoid the use of `::` in our code and use a [xportr-package.R](https://github.com/atorus-research/xportr/blob/devel/R/xportr-package.R) file to load all the needed imports
+    * Exception in Suggested packages that need to use double colon to avoid errors in `R CMD check`
 
 
 #### Assertions
