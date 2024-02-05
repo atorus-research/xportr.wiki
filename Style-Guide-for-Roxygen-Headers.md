@@ -17,7 +17,7 @@ Each of these functions assumes the availability of a well-defined specification
 
 ## @param Arguments for `xportr_` functions
 
-As the `xportr_` functions follow a common design the `@params` should all be the same.
+As the `xportr_` functions follow a common design the `@params` should all appear in the same order.
 
  - `.df` - A dataframe with columns that can be {_fill-in_}
  - `metadata` - An appropriate metadata object that has available {_fill-in_} avaiable 
